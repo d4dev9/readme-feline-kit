@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 56" width="800" height="56" role="img" aria-label="Paw trail horizontal divider">
+  <defs>
+    
+    <linearGradient id="trail-line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0" />
+      <stop offset="18%" stop-color="#94a3b8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#64748b" stop-opacity="0.5" />
+      <stop offset="82%" stop-color="#94a3b8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="paw-3d-warm" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#fbcfe8" />
+      <stop offset="55%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#be185d" />
+    </linearGradient>
+
+    
+    <linearGradient id="paw-3d-cool" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+
+    
+    <radialGradient id="paw-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect x="48" y="27.5" width="704" height="1.6" rx="0.8" fill="url(#trail-line-grad)" />
+
+  
+  <g transform="translate(205, 22) rotate(-14) scale(0.62)">
+    <ellipse cx="0" cy="14" rx="14" ry="3.8" fill="url(#paw-shadow)" />
+    <g fill="url(#paw-3d-warm)" stroke="#831843" stroke-width="1.35" stroke-linejoin="round">
+      <ellipse cx="-10.5" cy="-4.5" rx="3.5" ry="4.8" transform="rotate(-22 -10.5 -4.5)" />
+      <ellipse cx="-3.6" cy="-9.5" rx="3.6" ry="5.1" transform="rotate(-7 -3.6 -9.5)" />
+      <ellipse cx="3.6" cy="-9.5" rx="3.6" ry="5.1" transform="rotate(7 3.6 -9.5)" />
+      <ellipse cx="10.5" cy="-4.5" rx="3.5" ry="4.8" transform="rotate(22 10.5 -4.5)" />
+      <path d="M -9.5 5.2 C -9.5 0.8, -4.5 -1.5, 0 -1.5 C 4.5 -1.5, 9.5 0.8, 9.5 5.2 C 9.5 9.2, 5.2 11, 0 11 C -5.2 11, -9.5 9.2, -9.5 5.2 Z" />
+    </g>
+    <ellipse cx="-3.5" cy="-8.5" rx="2.4" ry="1" fill="#ffffff" opacity="0.45" />
+  </g>
+
+  
+  <g transform="translate(335, 34) rotate(12) scale(0.68)">
+    <ellipse cx="0" cy="14" rx="14" ry="3.8" fill="url(#paw-shadow)" />
+    <g fill="url(#paw-3d-cool)" stroke="#0c4a6e" stroke-width="1.35" stroke-linejoin="round">
+      <ellipse cx="-10.5" cy="-4.5" rx="3.5" ry="4.8" transform="rotate(-22 -10.5 -4.5)" />
+      <ellipse cx="-3.6" cy="-9.5" rx="3.6" ry="5.1" transform="rotate(-7 -3.6 -9.5)" />
+      <ellipse cx="3.6" cy="-9.5" rx="3.6" ry="5.1" transform="rotate(7 3.6 -9.5)" />
+      <ellipse cx="10.5" cy="-4.5" rx="3.5" ry="4.8" transform="rotate(22 10.5 -4.5)" />
+      <path d="M -9.5 5.2 C -9.5 0.8, -4.5 -1.5, 0 -1.5 C 4.5 -1.5, 9.5 0.8, 9.5 5.2 C 9.5 9.2, 5.2 11, 0 11 C -5.2 11, -9.5 9.2, -9.5 5.2 Z" />
+    </g>
+    <ellipse cx="-3.5" cy="-8.5" rx="2.4" ry="1" fill="#ffffff" opacity="0.45" />
+  </g>
+
+  
+  <g transform="translate(465, 22) rotate(-10) scale(0.72)">
+    <ellipse cx="0" cy="14" rx="14" ry="3.8" fill="url(#paw-shadow)" />
+    <g fill="url(#paw-3d-warm)" stroke="#831843" stroke-width="1.35" stroke-linejoin="round">
+      <ellipse cx="-10.5" cy="-4.5" rx="3.5" ry="4.8" transform="rotate(-22 -10.5 -4.5)" />
+      <ellipse cx="-3.6" cy="-9.5" rx="3.6" ry="5.1" transform="rotate(-7 -3.6 -9.5)" />
+      <ellipse cx="3.6" cy="-9.5" rx="3.6" ry="5.1" transform="rotate(7 3.6 -9.5)" />
+      <ellipse cx="10.5" cy="-4.5" rx="3.5" ry="4.8" transform="rotate(22 10.5 -4.5)" />
+      <path d="M -9.5 5.2 C -9.5 0.8, -4.5 -1.5, 0 -1.5 C 4.5 -1.5, 9.5 0.8, 9.5 5.2 C 9.5 9.2, 5.2 11, 0 11 C -5.2 11, -9.5 9.2, -9.5 5.2 Z" />
+    </g>
+    <ellipse cx="-3.5" cy="-8.5" rx="2.4" ry="1" fill="#ffffff" opacity="0.45" />
+  </g>
+
+  
+  <g transform="translate(595, 34) rotate(14) scale(0.62)">
+    <ellipse cx="0" cy="14" rx="14" ry="3.8" fill="url(#paw-shadow)" />
+    <g fill="url(#paw-3d-cool)" stroke="#0c4a6e" stroke-width="1.35" stroke-linejoin="round">
+      <ellipse cx="-10.5" cy="-4.5" rx="3.5" ry="4.8" transform="rotate(-22 -10.5 -4.5)" />
+      <ellipse cx="-3.6" cy="-9.5" rx="3.6" ry="5.1" transform="rotate(-7 -3.6 -9.5)" />
+      <ellipse cx="3.6" cy="-9.5" rx="3.6" ry="5.1" transform="rotate(7 3.6 -9.5)" />
+      <ellipse cx="10.5" cy="-4.5" rx="3.5" ry="4.8" transform="rotate(22 10.5 -4.5)" />
+      <path d="M -9.5 5.2 C -9.5 0.8, -4.5 -1.5, 0 -1.5 C 4.5 -1.5, 9.5 0.8, 9.5 5.2 C 9.5 9.2, 5.2 11, 0 11 C -5.2 11, -9.5 9.2, -9.5 5.2 Z" />
+    </g>
+    <ellipse cx="-3.5" cy="-8.5" rx="2.4" ry="1" fill="#ffffff" opacity="0.45" />
+  </g>
+</svg>

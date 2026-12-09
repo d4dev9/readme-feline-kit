@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 56" width="800" height="56" role="img" aria-label="Sleeping cat horizontal divider">
+  <defs>
+    
+    <linearGradient id="sleep-line-left" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0" />
+      <stop offset="35%" stop-color="#94a3b8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="sleep-line-right" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#94a3b8" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="sleep-cat-body" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#c4b5fd" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#5b21b6" />
+    </linearGradient>
+
+    
+    <linearGradient id="sleep-cat-pink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbcfe8" />
+      <stop offset="100%" stop-color="#f472b6" />
+    </linearGradient>
+
+    
+    <radialGradient id="sleep-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <ellipse cx="400" cy="48.5" rx="48" ry="4.2" fill="url(#sleep-shadow)" />
+
+  
+  <rect x="44" y="31" width="302" height="1.8" rx="0.9" fill="url(#sleep-line-left)" />
+  <rect x="454" y="31" width="302" height="1.8" rx="0.9" fill="url(#sleep-line-right)" />
+
+  
+  <g transform="translate(400, 30)">
+    
+    <path d="M 14 11 C 25 11, 29 4, 24 -1 C 20 -5, 15 -2, 16 2" fill="none" stroke="#4c1d95" stroke-width="5.2" stroke-linecap="round" />
+    <path d="M 14 11 C 25 11, 29 4, 24 -1 C 20 -5, 15 -2, 16 2" fill="none" stroke="url(#sleep-cat-body)" stroke-width="3.2" stroke-linecap="round" />
+
+    
+    <ellipse cx="1" cy="7.5" rx="18" ry="8.5" fill="url(#sleep-cat-body)" stroke="#4c1d95" stroke-width="1.35" />
+
+    
+    <g fill="url(#sleep-cat-body)" stroke="#4c1d95" stroke-width="1.35" stroke-linejoin="round">
+      
+      <path d="M -17 -3 L -15.5 -14 L -8 -7 Z" />
+      
+      <path d="M -2 -7 L 3.5 -14 L 5 -3 Z" />
+      
+      <ellipse cx="-7" cy="-1.5" rx="11.5" ry="9.5" />
+    </g>
+
+    
+    <polygon points="-15.2,-4.5 -14.5,-11.5 -9.5,-7" fill="url(#sleep-cat-pink)" />
+    <polygon points="-1.2,-7 2.4,-11.5 3.6,-4.5" fill="url(#sleep-cat-pink)" />
+
+    
+    <path d="M -12.5 -1 C -11 0.8, -9.2 0.8, -8 -1" fill="none" stroke="#2e1065" stroke-width="1.3" stroke-linecap="round" />
+    <path d="M -4 -1 C -2.8 0.8, -1 0.8, 0.5 -1" fill="none" stroke="#2e1065" stroke-width="1.3" stroke-linecap="round" />
+
+    
+    <polygon points="-6,1 -7.3,2.3 -4.7,2.3" fill="url(#sleep-cat-pink)" stroke="#4c1d95" stroke-width="0.7" stroke-linejoin="round" />
+    <g stroke="#4c1d95" stroke-width="1" stroke-linecap="round" opacity="0.75">
+      <line x1="-20" y1="0.5" x2="-15.5" y2="1.3" />
+      <line x1="-19.5" y1="3.3" x2="-15.5" y2="3" />
+      <line x1="6.5" y1="1.3" x2="11" y2="0.5" />
+      <line x1="6.5" y1="3" x2="10.5" y2="3.3" />
+    </g>
+
+    
+    <ellipse cx="-8.5" cy="-8.5" rx="4" ry="1.1" fill="#ffffff" opacity="0.4" />
+  </g>
+
+  
+  <path d="M 432 14 H 439 L 432 21 H 439" fill="none" stroke="#a78bfa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.85" />
+</svg>

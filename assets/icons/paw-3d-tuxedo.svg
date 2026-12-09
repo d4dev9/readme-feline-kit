@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="3D black and white tuxedo cat paw">
+  <defs>
+    <radialGradient id="shadow-tuxedo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.5" />
+      <stop offset="75%" stop-color="#0f172a" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fur-tuxedo-black" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="45%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="fur-tuxedo-white" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+    <radialGradient id="pad-tuxedo" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fbcfe8" />
+      <stop offset="58%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#be185d" />
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="60" cy="102" rx="34" ry="7" fill="url(#shadow-tuxedo)" />
+
+  <g transform="translate(60, 62) scale(1.75)">
+    <ellipse cx="-14.5" cy="-6" rx="5.6" ry="7.8" transform="rotate(-22 -14.5 -6)" fill="url(#fur-tuxedo-white)" stroke="#cbd5e1" stroke-width="0.35" />
+    <ellipse cx="-5.2" cy="-13.5" rx="5.8" ry="8.4" transform="rotate(-7 -5.2 -13.5)" fill="url(#fur-tuxedo-white)" stroke="#cbd5e1" stroke-width="0.35" />
+    <ellipse cx="5.2" cy="-13.5" rx="5.8" ry="8.4" transform="rotate(7 5.2 -13.5)" fill="url(#fur-tuxedo-white)" stroke="#cbd5e1" stroke-width="0.35" />
+    <ellipse cx="14.5" cy="-6" rx="5.6" ry="7.8" transform="rotate(22 14.5 -6)" fill="url(#fur-tuxedo-white)" stroke="#cbd5e1" stroke-width="0.35" />
+    <path d="M -16 7 C -16 -2, -7 -6.5, 0 -6.5 C 7 -6.5, 16 -2, 16 7 C 16 14.5, 9 17.5, 0 17.5 C -9 17.5, -16 14.5, -16 7 Z" fill="url(#fur-tuxedo-black)" stroke="#475569" stroke-width="0.35" />
+    <ellipse cx="-12.5" cy="-5.5" rx="2.6" ry="4" transform="rotate(-22 -12.5 -5.5)" fill="url(#pad-tuxedo)" />
+    <ellipse cx="-4.5" cy="-12" rx="2.7" ry="4.3" transform="rotate(-7 -4.5 -12)" fill="url(#pad-tuxedo)" />
+    <ellipse cx="4.5" cy="-12" rx="2.7" ry="4.3" transform="rotate(7 4.5 -12)" fill="url(#pad-tuxedo)" />
+    <ellipse cx="12.5" cy="-5.5" rx="2.6" ry="4" transform="rotate(22 12.5 -5.5)" fill="url(#pad-tuxedo)" />
+    <path d="M -9.5 7.5 C -9.5 2.5, -4.5 0, 0 0 C 4.5 0, 9.5 2.5, 9.5 7.5 C 9.5 11.5, 5.5 13, 0 13 C -5.5 13, -9.5 11.5, -9.5 7.5 Z" fill="url(#pad-tuxedo)" />
+    <ellipse cx="-3" cy="4.5" rx="3.2" ry="1.5" fill="#ffffff" opacity="0.5" />
+  </g>
+</svg>

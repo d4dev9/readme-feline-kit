@@ -23,16 +23,11 @@
 
   *Coming soon.*
 
-<details>
-  <summary><strong>Badges (<code>assets/badges</code>)</strong></summary>
-  <br />
-
-  *Coming soon.*
-
 </details>
+
 
 ---
 
 ## License
 
-Released under the **MIT License**.
+Released under **MIT License**.

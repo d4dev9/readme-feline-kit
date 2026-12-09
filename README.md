@@ -44,7 +44,7 @@
 
   | Preview | File | HTML Snippet |
   | :---: | :--- | :--- |
-  | <img src="./assets/separators/paw-trio.svg" width="220" alt="Paw Trio" /> | `paw-trio.svg` | `<p align="center"><img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/triple-paw-divider.svg" width="100%" alt="Cat paw separator" /></p>` |
+  | <img src="./assets/separators/triple-paw-divider.svg" width="220" alt="Paw Trio" /> | `paw-trio.svg` | `<p align="center"><img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/triple-paw-divider.svg" width="100%" alt="Cat paw separator" /></p>` |
 
 </details>
 

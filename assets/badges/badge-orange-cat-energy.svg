@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 36" width="212" height="36" role="img" aria-label="Orange Cat Energy badge">
+  <defs>
+    <linearGradient id="bg-orange-energy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed" />
+      <stop offset="100%" stop-color="#ffedd5" />
+    </linearGradient>
+    <linearGradient id="badge-orange-energy" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="210" height="34" rx="17" fill="url(#bg-orange-energy)" stroke="#fdba74" stroke-width="1.2" />
+  <circle cx="19" cy="18" r="13.5" fill="url(#badge-orange-energy)" stroke="#fed7aa" stroke-width="0.9" />
+
+  <g transform="translate(19, 18.5) scale(0.62)" fill="#ffffff" stroke="#7c2d12" stroke-width="1.2" stroke-linejoin="round">
+    <ellipse cx="-10.5" cy="-4.5" rx="3.3" ry="4.5" transform="rotate(-24 -10.5 -4.5)" />
+    <ellipse cx="-3.8" cy="-9.5" rx="3.4" ry="4.8" transform="rotate(-8 -3.8 -9.5)" />
+    <ellipse cx="3.8" cy="-9.5" rx="3.4" ry="4.8" transform="rotate(8 3.8 -9.5)" />
+    <ellipse cx="10.5" cy="-4.5" rx="3.3" ry="4.5" transform="rotate(24 10.5 -4.5)" />
+    <path d="M -8.5 5.5 C -8.5 1.2, -4.2 -1, 0 -1 C 4.2 -1, 8.5 1.2, 8.5 5.5 C 8.5 9.2, 4.8 10.8, 0 10.8 C -4.8 10.8, -8.5 9.2, -8.5 5.5 Z" />
+  </g>
+
+  <text x="122" y="22.5" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="700" fill="#7c2d12" letter-spacing="0.4">
+    ORANGE CAT ENERGY
+  </text>
+</svg>

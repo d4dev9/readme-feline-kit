@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="3D brown tabby cat paw">
+  <defs>
+    <radialGradient id="shadow-tabby" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0f172a" stop-opacity="0.45" />
+      <stop offset="75%" stop-color="#0f172a" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fur-tabby" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#d6b48c" />
+      <stop offset="50%" stop-color="#a67c52" />
+      <stop offset="100%" stop-color="#5c3d24" />
+    </linearGradient>
+    <radialGradient id="pad-tabby" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#f5c2c7" />
+      <stop offset="60%" stop-color="#c97b84" />
+      <stop offset="100%" stop-color="#7f3b44" />
+    </radialGradient>
+    <clipPath id="palm-clip-tabby">
+      <path d="M -16 7 C -16 -2, -7 -6.5, 0 -6.5 C 7 -6.5, 16 -2, 16 7 C 16 14.5, 9 17.5, 0 17.5 C -9 17.5, -16 14.5, -16 7 Z" />
+    </clipPath>
+  </defs>
+
+  <ellipse cx="60" cy="102" rx="34" ry="7" fill="url(#shadow-tabby)" />
+
+  <g transform="translate(60, 62) scale(1.75)">
+    <ellipse cx="-14.5" cy="-6" rx="5.6" ry="7.8" transform="rotate(-22 -14.5 -6)" fill="url(#fur-tabby)" />
+    <ellipse cx="-5.2" cy="-13.5" rx="5.8" ry="8.4" transform="rotate(-7 -5.2 -13.5)" fill="url(#fur-tabby)" />
+    <ellipse cx="5.2" cy="-13.5" rx="5.8" ry="8.4" transform="rotate(7 5.2 -13.5)" fill="url(#fur-tabby)" />
+    <ellipse cx="14.5" cy="-6" rx="5.6" ry="7.8" transform="rotate(22 14.5 -6)" fill="url(#fur-tabby)" />
+
+    <g clip-path="url(#palm-clip-tabby)">
+      <path d="M -16 7 C -16 -2, -7 -6.5, 0 -6.5 C 7 -6.5, 16 -2, 16 7 C 16 14.5, 9 17.5, 0 17.5 C -9 17.5, -16 14.5, -16 7 Z" fill="url(#fur-tabby)" />
+      <path d="M -17 1 C -12 0, -10 2, -8 3" stroke="#452712" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.55" />
+      <path d="M -17 7 C -12 6, -10 8, -8 9" stroke="#452712" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.55" />
+      <path d="M 17 1 C 12 0, 10 2, 8 3" stroke="#452712" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.55" />
+      <path d="M 17 7 C 12 6, 10 8, 8 9" stroke="#452712" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.55" />
+    </g>
+
+    <ellipse cx="-12.5" cy="-5.5" rx="2.6" ry="4" transform="rotate(-22 -12.5 -5.5)" fill="url(#pad-tabby)" />
+    <ellipse cx="-4.5" cy="-12" rx="2.7" ry="4.3" transform="rotate(-7 -4.5 -12)" fill="url(#pad-tabby)" />
+    <ellipse cx="4.5" cy="-12" rx="2.7" ry="4.3" transform="rotate(7 4.5 -12)" fill="url(#pad-tabby)" />
+    <ellipse cx="12.5" cy="-5.5" rx="2.6" ry="4" transform="rotate(22 12.5 -5.5)" fill="url(#pad-tabby)" />
+    <path d="M -9.5 7.5 C -9.5 2.5, -4.5 0, 0 0 C 4.5 0, 9.5 2.5, 9.5 7.5 C 9.5 11.5, 5.5 13, 0 13 C -5.5 13, -9.5 11.5, -9.5 7.5 Z" fill="url(#pad-tabby)" />
+    <ellipse cx="-3" cy="4.5" rx="3.2" ry="1.5" fill="#ffffff" opacity="0.55" />
+  </g>
+</svg>

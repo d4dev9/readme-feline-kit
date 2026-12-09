@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 24" width="144" height="24" role="img" aria-label="cat face badge">
+  <defs>
+    <clipPath id="clip-gh-cat-face">
+      <rect x="0.5" y="0.5" width="143" height="23" rx="4" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#clip-gh-cat-face)">
+    <rect x="0" y="0" width="32" height="24" fill="#db2777" />
+    <rect x="32" y="0" width="112" height="24" fill="#1f2937" />
+    <g transform="translate(16, 12.2) scale(0.45)" fill="#ffffff" stroke="#831843" stroke-width="1.35" stroke-linejoin="round" stroke-linecap="round">
+      
+      <path d="M -11 5.5 C -12.5 1, -11.5 -5, -9.5 -10.5 C -8.8 -12, -7 -12, -5.8 -10.5 L -3 -6.5 C -1 -7.5, 1 -7.5, 3 -6.5 L 5.8 -10.5 C 7 -12, 8.8 -12, 9.5 -10.5 C 11.5 -5, 12.5 1, 11 5.5 C 9.8 9.2, 5.2 10.5, 0 10.5 C -5.2 10.5, -9.8 9.2, -11 5.5 Z" />
+      
+      <circle cx="-4" cy="-0.5" r="1.4" fill="#831843" stroke="none" />
+      <circle cx="4" cy="-0.5" r="1.4" fill="#831843" stroke="none" />
+      
+      <polygon points="0,1.5 -1.6,3.2 1.6,3.2" fill="#f472b6" stroke="#831843" stroke-width="0.8" />
+      <path d="M 0 3.2 L 0 4.6 M -2.8 5.2 C -1.8 6.3, -0.6 6.2, 0 4.6 C 0.6 6.2, 1.8 6.3, 2.8 5.2" fill="none" stroke="#831843" stroke-width="1.15" />
+      
+      <line x1="-13.5" y1="1.2" x2="-8.2" y2="2.2" stroke="#831843" stroke-width="1.05" />
+      <line x1="-13.5" y1="4.4" x2="-8.2" y2="4.2" stroke="#831843" stroke-width="1.05" />
+      <line x1="13.5" y1="1.2" x2="8.2" y2="2.2" stroke="#831843" stroke-width="1.05" />
+      <line x1="13.5" y1="4.4" x2="8.2" y2="4.2" stroke="#831843" stroke-width="1.05" />
+    </g>
+    <text x="88" y="16" text-anchor="middle" font-family="Verdana, Geneva, sans-serif" font-size="10.5" font-weight="700" fill="#f9fafb" letter-spacing="0.4">
+      MEOW MODE
+    </text>
+  </g>
+  <rect x="0.5" y="0.5" width="143" height="23" rx="4" fill="none" stroke="#374151" stroke-width="1" />
+</svg>

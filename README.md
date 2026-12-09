@@ -48,13 +48,41 @@
 
 </details>
 
-<details>
-  <summary><strong>Badges (<code>assets/badges</code>)</strong></summary>
+<details open>
+  <summary><strong>GitHub Badges (<code>assets/badges/github</code>)</strong></summary>
   <br />
 
-  *Coming soon.*
+  | Preview | File | HTML Snippet |
+  | :---: | :--- | :--- |
+  | <img src="./assets/badges/github/badge-gh-cat-lover.svg" height="24" alt="Cat Lover" /> | `badge-gh-cat-lover.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-cat-lover.svg" height="24" alt="Cat Lover badge" />` |
+  | <img src="./assets/badges/github/badge-gh-cat-reviewed.svg" height="24" alt="Cat Reviewed" /> | `badge-gh-cat-reviewed.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-cat-reviewed.svg" height="24" alt="Cat Reviewed badge" />` |
+  | <img src="./assets/badges/github/badge-gh-cat-supervised.svg" height="24" alt="Cat Supervised" /> | `badge-gh-cat-supervised.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-cat-supervised.svg" height="24" alt="Cat Supervised badge" />` |
+  | <img src="./assets/badges/github/badge-gh-code-and-purr.svg" height="24" alt="Code and Purr" /> | `badge-gh-code-and-purr.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-code-and-purr.svg" height="24" alt="Code and Purr badge" />` |
+  | <img src="./assets/badges/github/badge-gh-coffee-and-purrs.svg" height="24" alt="Coffee and Purrs" /> | `badge-gh-coffee-and-purrs.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-coffee-and-purrs.svg" height="24" alt="Coffee and Purrs badge" />` |
+  | <img src="./assets/badges/github/badge-gh-paw-checks.svg" height="24" alt="Paw Checks" /> | `badge-gh-paw-checks.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-paw-checks.svg" height="24" alt="Paw Checks badge" />` |
+  | <img src="./assets/badges/github/badge-gh-purr-mode.svg" height="24" alt="Purr Mode" /> | `badge-gh-purr-mode.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-purr-mode.svg" height="24" alt="Purr Mode badge" />` |
+  | <img src="./assets/badges/github/badge-gh-zero-bugs.svg" height="24" alt="Zero Bugs" /> | `badge-gh-zero-bugs.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-zero-bugs.svg" height="24" alt="Zero Bugs badge" />` |
 
 </details>
+
+<details>
+  <summary><strong>Pill Badges (<code>assets/badges/pills</code>)</strong></summary>
+  <br />
+
+  | Preview | File | HTML Snippet |
+  | :---: | :--- | :--- |
+  | <img src="./assets/badges/pills/badge-cat-lover.svg" height="28" alt="Cat Lover Pill" /> | `badge-cat-lover.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-cat-lover.svg" height="28" alt="Cat Lover badge" />` |
+  | <img src="./assets/badges/pills/badge-cat-nap-required.svg" height="28" alt="Cat Nap Required Pill" /> | `badge-cat-nap-required.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-cat-nap-required.svg" height="28" alt="Cat Nap Required badge" />` |
+  | <img src="./assets/badges/pills/badge-certified-cat-person.svg" height="28" alt="Certified Cat Person Pill" /> | `badge-certified-cat-person.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-certified-cat-person.svg" height="28" alt="Certified Cat Person badge" />` |
+  | <img src="./assets/badges/pills/badge-code-and-purr.svg" height="28" alt="Code and Purr Pill" /> | `badge-code-and-purr.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-code-and-purr.svg" height="28" alt="Code and Purr badge" />` |
+  | <img src="./assets/badges/pills/badge-feline-friendly.svg" height="28" alt="Feline Friendly Pill" /> | `badge-feline-friendly.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-feline-friendly.svg" height="28" alt="Feline Friendly badge" />` |
+  | <img src="./assets/badges/pills/badge-meow-approved.svg" height="28" alt="Meow Approved Pill" /> | `badge-meow-approved.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-meow-approved.svg" height="28" alt="Meow Approved badge" />` |
+  | <img src="./assets/badges/pills/badge-orange-cat-energy.svg" height="28" alt="Orange Cat Energy Pill" /> | `badge-orange-cat-energy.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-orange-cat-energy.svg" height="28" alt="Orange Cat Energy badge" />` |
+  | <img src="./assets/badges/pills/badge-purr-mode.svg" height="28" alt="Purr Mode Pill" /> | `badge-purr-mode.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-purr-mode.svg" height="28" alt="Purr Mode badge" />` |
+  | <img src="./assets/badges/pills/badge-sleepy-cat.svg" height="28" alt="Sleepy Cat Pill" /> | `badge-sleepy-cat.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/pills/badge-sleepy-cat.svg" height="28" alt="Sleepy Cat badge" />` |
+
+</details>
+
 
 ---
 

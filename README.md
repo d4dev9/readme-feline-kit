@@ -43,29 +43,52 @@
   <summary><strong>Separators (<code>assets/separators</code>)</strong></summary>
   <br />
 
-  ### `git-paw-nodes-divider.svg`
-  <p align="center">
-    <img src="./assets/separators/git-paw-nodes-divider.svg" width="100%" alt="Git paw nodes divider" />
-  </p>
-  <code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/git-paw-nodes-divider.svg" width="100%" alt="Git paw nodes divider" /&gt;&lt;/p&gt;</code>
-
-  ### `paw-trail-divider.svg`
-  <p align="center">
-    <img src="./assets/separators/paw-trail-divider.svg" width="100%" alt="Paw trail divider" />
-  </p>
-  <code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/paw-trail-divider.svg" width="100%" alt="Paw trail divider" /&gt;&lt;/p&gt;</code>
-
-  ### `sleeping-cat-divider.svg`
-  <p align="center">
-    <img src="./assets/separators/sleeping-cat-divider.svg" width="100%" alt="Sleeping cat divider" />
-  </p>
-  <code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/sleeping-cat-divider.svg" width="100%" alt="Sleeping cat divider" /&gt;&lt;/p&gt;</code>
-
-  ### `triple-paw-divider.svg`
-  <p align="center">
-    <img src="./assets/separators/triple-paw-divider.svg" width="100%" alt="Triple paw divider" />
-  </p>
-  <code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/triple-paw-divider.svg" width="100%" alt="Triple paw divider" /&gt;&lt;/p&gt;</code>
+  <table>
+    <thead>
+      <tr>
+        <th align="left">File</th>
+        <th align="left">HTML Snippet</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td colspan="2" align="center">
+          <img src="./assets/separators/git-paw-nodes-divider.svg" width="100%" alt="Git paw nodes divider" />
+        </td>
+      </tr>
+      <tr>
+        <td><code>git-paw-nodes-divider.svg</code></td>
+        <td><code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/git-paw-nodes-divider.svg" width="100%" alt="Git paw nodes divider" /&gt;&lt;/p&gt;</code></td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <img src="./assets/separators/paw-trail-divider.svg" width="100%" alt="Paw trail divider" />
+        </td>
+      </tr>
+      <tr>
+        <td><code>paw-trail-divider.svg</code></td>
+        <td><code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/paw-trail-divider.svg" width="100%" alt="Paw trail divider" /&gt;&lt;/p&gt;</code></td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <img src="./assets/separators/sleeping-cat-divider.svg" width="100%" alt="Sleeping cat divider" />
+        </td>
+      </tr>
+      <tr>
+        <td><code>sleeping-cat-divider.svg</code></td>
+        <td><code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/sleeping-cat-divider.svg" width="100%" alt="Sleeping cat divider" /&gt;&lt;/p&gt;</code></td>
+      </tr>
+      <tr>
+        <td colspan="2" align="center">
+          <img src="./assets/separators/triple-paw-divider.svg" width="100%" alt="Triple paw divider" />
+        </td>
+      </tr>
+      <tr>
+        <td><code>triple-paw-divider.svg</code></td>
+        <td><code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/triple-paw-divider.svg" width="100%" alt="Triple paw divider" /&gt;&lt;/p&gt;</code></td>
+      </tr>
+    </tbody>
+  </table>
 
 </details>
 

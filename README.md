@@ -26,6 +26,7 @@
 
   | Preview | File | HTML Snippet |
   | :---: | :--- | :--- |
+  | <img src="./assets/icons/paw-3d-black-cat.svg" width="40" alt="Black Cat Paw" /> | `paw-3d-black-cat.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/icons/paw-3d-black-cat.svg" width="48" alt="Black cat paw" />` |
   | <img src="./assets/icons/paw-3d-orange-cat.svg" width="40" alt="Orange Cat Paw" /> | `paw-3d-orange-cat.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/icons/paw-3d-orange-cat.svg" width="48" alt="Orange cat paw" />` |
   | <img src="./assets/icons/paw-3d-gray-cat.svg" width="40" alt="Gray Cat Paw" /> | `paw-3d-gray-cat.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/icons/paw-3d-gray-cat.svg" width="48" alt="Gray cat paw" />` |
   | <img src="./assets/icons/paw-3d-white-cat.svg" width="40" alt="White Cat Paw" /> | `paw-3d-white-cat.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/icons/paw-3d-white-cat.svg" width="48" alt="White cat paw" />` |
@@ -42,9 +43,29 @@
   <summary><strong>Separators (<code>assets/separators</code>)</strong></summary>
   <br />
 
-  | Preview | File | HTML Snippet |
-  | :---: | :--- | :--- |
-  | <img src="./assets/separators/triple-paw-divider.svg" width="220" alt="Paw Trio" /> | `paw-trio.svg` | `<p align="center"><img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/triple-paw-divider.svg" width="100%" alt="Cat paw separator" /></p>` |
+  ### `git-paw-nodes-divider.svg`
+  <p align="center">
+    <img src="./assets/separators/git-paw-nodes-divider.svg" width="100%" alt="Git paw nodes divider" />
+  </p>
+  <code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/git-paw-nodes-divider.svg" width="100%" alt="Git paw nodes divider" /&gt;&lt;/p&gt;</code>
+
+  ### `paw-trail-divider.svg`
+  <p align="center">
+    <img src="./assets/separators/paw-trail-divider.svg" width="100%" alt="Paw trail divider" />
+  </p>
+  <code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/paw-trail-divider.svg" width="100%" alt="Paw trail divider" /&gt;&lt;/p&gt;</code>
+
+  ### `sleeping-cat-divider.svg`
+  <p align="center">
+    <img src="./assets/separators/sleeping-cat-divider.svg" width="100%" alt="Sleeping cat divider" />
+  </p>
+  <code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/sleeping-cat-divider.svg" width="100%" alt="Sleeping cat divider" /&gt;&lt;/p&gt;</code>
+
+  ### `triple-paw-divider.svg`
+  <p align="center">
+    <img src="./assets/separators/triple-paw-divider.svg" width="100%" alt="Triple paw divider" />
+  </p>
+  <code>&lt;p align="center"&gt;&lt;img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/separators/triple-paw-divider.svg" width="100%" alt="Triple paw divider" /&gt;&lt;/p&gt;</code>
 
 </details>
 
@@ -59,9 +80,13 @@
   | <img src="./assets/badges/github/badge-gh-cat-supervised.svg" height="24" alt="Cat Supervised" /> | `badge-gh-cat-supervised.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-cat-supervised.svg" height="24" alt="Cat Supervised badge" />` |
   | <img src="./assets/badges/github/badge-gh-code-and-purr.svg" height="24" alt="Code and Purr" /> | `badge-gh-code-and-purr.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-code-and-purr.svg" height="24" alt="Code and Purr badge" />` |
   | <img src="./assets/badges/github/badge-gh-coffee-and-purrs.svg" height="24" alt="Coffee and Purrs" /> | `badge-gh-coffee-and-purrs.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-coffee-and-purrs.svg" height="24" alt="Coffee and Purrs badge" />` |
+  | <img src="./assets/badges/github/badge-gh-docs-cat-audited.svg" height="24" alt="Docs Cat-Audited" /> | `badge-gh-docs-cat-audited.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-docs-cat-audited.svg" height="24" alt="Docs Cat-Audited badge" />` |
   | <img src="./assets/badges/github/badge-gh-paw-checks.svg" height="24" alt="Paw Checks" /> | `badge-gh-paw-checks.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-paw-checks.svg" height="24" alt="Paw Checks badge" />` |
+  | <img src="./assets/badges/github/badge-gh-pr-purr-approved.svg" height="24" alt="PR Purr-Approved" /> | `badge-gh-pr-purr-approved.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-pr-purr-approved.svg" height="24" alt="PR Purr-Approved badge" />` |
+  | <img src="./assets/badges/github/badge-gh-prs-cat-friendly.svg" height="24" alt="PRs Cat-Friendly" /> | `badge-gh-prs-cat-friendly.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-prs-cat-friendly.svg" height="24" alt="PRs Cat-Friendly badge" />` |
   | <img src="./assets/badges/github/badge-gh-purr-mode.svg" height="24" alt="Purr Mode" /> | `badge-gh-purr-mode.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-purr-mode.svg" height="24" alt="Purr Mode badge" />` |
   | <img src="./assets/badges/github/badge-gh-zero-bugs.svg" height="24" alt="Zero Bugs" /> | `badge-gh-zero-bugs.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-gh-zero-bugs.svg" height="24" alt="Zero Bugs badge" />` |
+  | <img src="./assets/badges/github/badge-meow-mode.svg" height="24" alt="Meow Mode" /> | `badge-meow-mode.svg` | `<img src="https://raw.githubusercontent.com/d4dev9/readme-feline-kit/main/assets/badges/github/badge-meow-mode.svg" height="24" alt="Meow Mode badge" />` |
 
 </details>
 
@@ -83,9 +108,5 @@
 
 </details>
 
-
 ---
 
-## License
-
-Released under **MIT License**.
